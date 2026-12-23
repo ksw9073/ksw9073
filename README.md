@@ -8,13 +8,13 @@
 
 ### 대표 프로젝트
 
-[핀버](https://ksw9073.github.io/web/projects/finber)  
+[핀버(Finber) 핀테크 플랫폼](https://ksw9073.github.io/web/projects/finber)  
 온라인 셀러를 위한 빠른정산 서비스. 반응형 웹사이트의 모든 화면과 팝업을 구축·운영했습니다.
 
-[굿메이드](https://ksw9073.github.io/web/projects/goodmade)  
+[굿메이드 굿즈 제작 플랫폼](https://ksw9073.github.io/web/projects/goodmade)  
 커스텀 굿즈 제작 플랫폼. 고도몰 기반 반응형 웹사이트의 사용자 화면 전체를 구축했습니다.
 
-[블루팜코리아](https://ksw9073.github.io/web/projects/bluepharm)  
+[블루팜코리아 전문의약품 B2B 쇼핑몰](https://ksw9073.github.io/web/projects/bluepharm)  
 병·의원 대상 의약품 B2B 쇼핑몰. 4개 쇼핑몰의 PC·모바일 적응형 퍼블리싱과 UI 개발을 맡았습니다.
 
 ### 할 수 있는 것
