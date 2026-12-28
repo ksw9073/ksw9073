@@ -28,10 +28,8 @@
 
 ### 기술
 
-| | |
-|---|---|
 | **Skills** | HTML5 · CSS3 · JavaScript (ES6+) · jQuery |
-| **Libraries · API** | GSAP · Swiper · Chart.js · Cropper.js · jQuery UI · Vimeo Player API · IntersectionObserver · FileReader · 다음 우편번호 API |
+|---|---|
 | **Tools** | VS Code · IntelliJ IDEA · Figma · Photoshop · Illustrator · Git / GitHub · Fork · FileZilla |
 
 ### 연락
