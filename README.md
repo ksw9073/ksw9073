@@ -29,7 +29,7 @@
 ### 기술
 
 | **Skills** | HTML5 · CSS3 · JavaScript (ES6+) · jQuery |
-|---|---|
+|:---|:---|
 | **Tools** | VS Code · IntelliJ IDEA · Figma · Photoshop · Illustrator · Git / GitHub · Fork · FileZilla |
 
 ### 연락
